@@ -1,0 +1,10 @@
+{
+  "appId": "com.oxxo.expeditions",
+  "appName": "OXXO Expéditions",
+  "webDir": "www",
+  "server": {
+    "url": "https://oxxo-expeditions.netlify.app/",
+    "cleartext": false,
+    "androidScheme": "https"
+  }
+}
